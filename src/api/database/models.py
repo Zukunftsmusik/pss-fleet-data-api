@@ -192,7 +192,7 @@ class UserDB(UserBaseDB, table=True):
 
     user_name: str = Field(min_length=1)
     """The PSS property `Name` of the User as returned by the PSS API."""
-    trophy: int = Field(ge=0)
+    trophy: int
     """The PSS property `Trophy` of the User as returned by the PSS API."""
     alliance_score: int = Field(ge=0, default=0)
     """The PSS property `AllianceScore` (stars) of the User as returned by the PSS API."""
